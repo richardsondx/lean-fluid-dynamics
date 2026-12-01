@@ -1,5 +1,10 @@
 # lean-fluid-dynamics
 
+[![Lean](https://github.com/richardsondx/lean-fluid-dynamics/actions/workflows/lean.yml/badge.svg)](https://github.com/richardsondx/lean-fluid-dynamics/actions/workflows/lean.yml)
+[![Lean 4](https://img.shields.io/badge/Lean-v4.23.0-blue)](https://github.com/leanprover/lean4/releases/tag/v4.23.0)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+
+
 Fluid dynamics in standalone Lean core, with no Mathlib import. It proves continuity, Euler, and Navier-Stokes forms in an abstract model. It proves kinetic energy is non-negative. It proves enstrophy and dissipation are non-negative. It proves Navier-Stokes equals Euler when viscosity vanishes. It proves the Bernoulli split. Lean checks every theorem.
 
 ## Part of Physics in Lean
